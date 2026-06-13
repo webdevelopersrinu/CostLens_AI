@@ -1,0 +1,170 @@
+[
+  {
+    "id": "d1eg7fmpmlidu87cl31cnfrqbs",
+    "title": "Project Nova - Sprint Retro",
+    "start": "2026-07-01T10:00:00+05:30",
+    "project": "Project Nova"
+  },
+  {
+    "id": "3lgfg30n621sqk8s0o8baav63c",
+    "title": "Project Atlas - Sprint Retro",
+    "start": "2026-07-02T16:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "39s9ek41gqols0j8emb2e0d2gs",
+    "title": "Project Helix - Architecture Sync",
+    "start": "2026-07-02T11:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "5ntid4jb9o138kd14oe1ib9gjo",
+    "title": "Project Helix - Client Call",
+    "start": "2026-07-03T16:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "2o0rl75unuj3tvm4j82vp8tp6s",
+    "title": "Project Helix - Demo",
+    "start": "2026-07-06T14:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "he7e5kmv9paglhne63m8pvvfcs",
+    "title": "Project Helix - Sprint Planning",
+    "start": "2026-07-07T13:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "k2cfsmuohumhutl2vitsfd1umo",
+    "title": "Project Atlas - Design Review",
+    "start": "2026-07-07T11:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "9kk1f0ha1q532gn08kovthp720",
+    "title": "Project Atlas - Demo",
+    "start": "2026-07-08T13:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "admd95jjopev7isjeohcblukrs",
+    "title": "Project Atlas - Architecture Sync",
+    "start": "2026-07-09T10:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "8gg4d3s765r7l0m2k1okodii90",
+    "title": "Project Atlas - Bug Triage",
+    "start": "2026-07-10T12:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "3q06r4audtk22cjjtdgemkslu4",
+    "title": "Project Orion - Architecture Sync",
+    "start": "2026-07-13T16:00:00+05:30",
+    "project": "Project Orion"
+  },
+  {
+    "id": "l8g01eaeek7b0t0nk2her6428s",
+    "title": "Project Atlas - Architecture Sync",
+    "start": "2026-07-13T11:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "9jngns7a1ncg247sl6a18am9ok",
+    "title": "Project Atlas - Client Call",
+    "start": "2026-07-14T10:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "fp9esvgvo81obs40gkpl4561e0",
+    "title": "Project Atlas - Sprint Retro",
+    "start": "2026-07-14T12:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "pd98mtbr0b9blk3th1q6895bd0",
+    "title": "Project Helix - Demo",
+    "start": "2026-07-15T12:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "v3rqhmk5telonilb23tgj0dphg",
+    "title": "Project Helix - Client Call",
+    "start": "2026-07-16T16:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "rshf1iebcnet32aaec446qvtk8",
+    "title": "Project Helix - Client Call",
+    "start": "2026-07-17T11:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "2o0ko915log9592quie7dj6cnk",
+    "title": "Project Helix - Daily Standup",
+    "start": "2026-07-20T10:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "klphdfso12aqn8e7v47tjmchro",
+    "title": "Project Helix - Daily Standup",
+    "start": "2026-07-21T09:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "p9l1c32mmbd14lureq7g86pav8",
+    "title": "Project Atlas - Demo",
+    "start": "2026-07-22T12:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "arbphemtlqj07staa6inga0q2s",
+    "title": "Project Atlas - Sprint Planning",
+    "start": "2026-07-23T11:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "78dpjjpvlpnopcqku1p3uaulj8",
+    "title": "Project Orion - Demo",
+    "start": "2026-07-24T09:00:00+05:30",
+    "project": "Project Orion"
+  },
+  {
+    "id": "rp668orsg7nlie5pf163v0jnac",
+    "title": "Project Atlas - Daily Standup",
+    "start": "2026-07-27T09:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "d9s8lmhe841dqra8d3nep7uc1s",
+    "title": "Project Atlas - Client Call",
+    "start": "2026-07-28T15:00:00+05:30",
+    "project": "Project Atlas"
+  },
+  {
+    "id": "tji4c8u0b73v65gf7rth8ohmqg",
+    "title": "Project Helix - Client Call",
+    "start": "2026-07-29T15:00:00+05:30",
+    "project": "Project Helix"
+  },
+  {
+    "id": "30s5auiculufhaqt8tdfqmlsqk",
+    "title": "Project Nova - Daily Standup",
+    "start": "2026-07-29T09:00:00+05:30",
+    "project": "Project Nova"
+  },
+  {
+    "id": "oo6t929m3n3i265toc7vabkosk",
+    "title": "Project Orion - Sprint Retro",
+    "start": "2026-07-30T14:00:00+05:30",
+    "project": "Project Orion"
+  },
+  {
+    "id": "46s5tc7efffakdsqmsfsci59j8",
+    "title": "Project Helix - Sprint Planning",
+    "start": "2026-07-31T14:00:00+05:30",
+    "project": "Project Helix"
+  }
+]

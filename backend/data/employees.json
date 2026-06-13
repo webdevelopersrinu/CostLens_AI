@@ -1,0 +1,18 @@
+{
+  "roles": {
+    "Intern": 300,
+    "Software Engineer": 1000,
+    "Senior Engineer": 1500,
+    "Tech Lead": 2000,
+    "Manager": 2500,
+    "Director": 4000
+  },
+  "employees": [
+    { "email": "webdeveloper.srinu9@gmail.com", "name": "Srinu (Owner)", "role": "Tech Lead", "team": "Engineering" },
+    { "email": "emp1@test.com", "name": "Asha",  "role": "Software Engineer", "team": "Engineering" },
+    { "email": "emp2@test.com", "name": "Ravi",  "role": "Senior Engineer",   "team": "Engineering" },
+    { "email": "emp3@test.com", "name": "Meena", "role": "Manager",           "team": "Product" },
+    { "email": "emp4@test.com", "name": "Karan", "role": "Software Engineer",  "team": "Product" }
+  ],
+  "defaultRole": "Software Engineer"
+}

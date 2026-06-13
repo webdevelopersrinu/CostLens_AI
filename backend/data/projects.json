@@ -1,0 +1,8 @@
+{
+  "projects": [
+    { "name": "Project Atlas", "description": "Cloud migration & infrastructure", "keywords": ["atlas", "cloud", "migration", "infra"] },
+    { "name": "Project Orion", "description": "Mobile app development", "keywords": ["orion", "mobile", "app", "android", "ios"] },
+    { "name": "Project Nova",  "description": "Payments revamp",          "keywords": ["nova", "payment", "checkout", "billing"] },
+    { "name": "Project Helix", "description": "Analytics platform",        "keywords": ["helix", "analytics", "dashboard", "data", "report"] }
+  ]
+}
